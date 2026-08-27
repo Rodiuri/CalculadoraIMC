@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Exercicio2</string>
+    <string name="adulto">Adulto</string>
+    <string name="infantil">Infantil</string>
+</resources>
